@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202447866463",
+    "project_id": "robot-chess-ai",
+    "storage_bucket": "robot-chess-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202447866463:android:9f061d7c63be5c064a29ea",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEZcRSrkcBjxFV5uaCy8uw7oAX2Nbdg8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
